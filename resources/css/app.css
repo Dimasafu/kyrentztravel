@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --primary: #0ea5e9;
+    --secondary: #0284c7;
+    --accent: #f59e0b;
+}
