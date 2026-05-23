@@ -7,3 +7,272 @@
     --secondary: #0284c7;
     --accent: #f59e0b;
 }
+/* ======================================================
+AUTH PAGE
+====================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+}
+
+.auth-page{
+    min-height:100vh;
+    background-image:url("../assets/images/login-bg.jpg");
+    background-size:cover;
+    background-position:center center;
+    background-repeat:no-repeat;
+    position:relative;
+    overflow:hidden;
+}
+
+.auth-overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.35);
+    backdrop-filter:blur(2px);
+}
+
+.auth-container{
+    position:relative;
+    z-index:2;
+    min-height:100vh;
+
+    display:grid;
+    grid-template-columns:1fr 480px;
+
+    align-items:center;
+    justify-content:center;
+
+    gap:80px;
+
+    max-width:1250px;
+    margin:auto;
+
+    padding:40px;
+}
+
+.auth-left{
+    color:#fff;
+    max-width:520px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.auth-brand{
+    font-size:14px;
+    letter-spacing:3px;
+    margin-bottom:20px;
+    opacity:.9;
+}
+
+.auth-left h1{
+    font-size:72px;
+    line-height:1.05;
+    margin-bottom:24px;
+    font-weight:700;
+}
+
+.auth-left p{
+    font-size:18px;
+    line-height:1.9;
+    opacity:.9;
+}
+
+.auth-right{
+    display:flex;
+    justify-content:center;
+}
+
+.auth-card{
+    width:100%;
+    max-width:480px;
+    background:rgba(255,255,255,.15);
+    border:1px solid rgba(255,255,255,.2);
+    backdrop-filter:blur(14px);
+    padding:45px;
+    border-radius:32px;
+    box-shadow:0 20px 60px rgba(0,0,0,.2);
+}
+
+.auth-form-header{
+    text-align:center;
+    margin-bottom:32px;
+}
+
+.auth-form-header h2{
+    font-size:34px;
+    color:#fff;
+    margin-bottom:10px;
+}
+
+.auth-form-header p{
+    color:rgba(255,255,255,.8);
+    line-height:1.8;
+}
+
+.auth-group{
+    margin-bottom:22px;
+}
+
+.auth-group label{
+    display:block;
+    margin-bottom:10px;
+    color:#fff;
+    font-size:14px;
+    font-weight:500;
+}
+
+.auth-group input{
+    width:100%;
+    height:58px;
+    border:none;
+    border-radius:14px;
+    padding:0 18px;
+    font-size:15px;
+    outline:none;
+    background:#fff;
+}
+
+.auth-btn{
+    width:100%;
+    height:58px;
+    border:none;
+    border-radius:14px;
+    background:#0ea5e9;
+    color:#fff;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s ease;
+    margin-top:10px;
+}
+
+.auth-btn:hover{
+    background:#0284c7;
+    transform:translateY(-2px);
+}
+
+.remember-row{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+.remember-check{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    color:#fff;
+    font-size:14px;
+}
+
+.forgot-link{
+    color:#fff;
+    font-size:14px;
+    text-decoration:none;
+}
+
+.forgot-link:hover{
+    text-decoration:underline;
+}
+
+.back-login{
+    margin-top:24px;
+    text-align:center;
+}
+
+.back-login a{
+    color:#fff;
+    text-decoration:none;
+}
+
+.back-login a:hover{
+    text-decoration:underline;
+}
+
+.auth-error{
+    color:#fecaca;
+    font-size:13px;
+    margin-top:8px;
+}
+
+.auth-success{
+    color:#bbf7d0;
+    margin-bottom:20px;
+    text-align:center;
+}
+
+/* ======================================================
+RESPONSIVE
+====================================================== */
+
+@media(max-width:992px){
+
+    .auth-container{
+        grid-template-columns:1fr;
+        padding:40px 20px;
+    }
+
+    .auth-left{
+        display:none;
+    }
+
+    .auth-card{
+        max-width:480px;
+    }
+
+}
+
+@media(max-width:576px){
+
+    .auth-card{
+        padding:30px 24px;
+        border-radius:24px;
+    }
+
+    .auth-form-header h2{
+        font-size:28px;
+    }
+
+}
+/* ======================================================
+BETTER IMAGE POSITION
+====================================================== */
+
+@media(min-width:1400px){
+
+    .auth-page{
+        background-size:100%;
+    }
+
+}
+
+@media(max-width:1200px){
+
+    .auth-container{
+        gap:50px;
+    }
+
+    .auth-left h1{
+        font-size:60px;
+    }
+
+}
+
+@media(max-width:992px){
+
+    .auth-page{
+        background-position:center;
+        background-size:cover;
+    }
+
+}

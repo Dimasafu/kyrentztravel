@@ -2,126 +2,436 @@
 
 @section('content')
 
-<!-- HERO -->
-<header class="hero-hero">
-    
+<!-- ======================================================
+HERO
+====================================================== -->
+
+<section class="home-modern-hero  blog-modern-hero">
+
     <div class="hero-overlay"></div>
 
-    <div class="hero-inner">
-        <div class="hero-content">
-            <div class="eyebrow">Welcome to Kyrentz Travel</div>
+    <div class="container">
 
-            <h1 class="hero-title">
-                Explore Batam With Local Experts
-            </h1>
+        <div class="home-hero-grid">
 
-            <p class="hero-desc">
-                City tour, snorkeling, mangrove, private trip & transport service.
-            </p>
+            <div class="hero-left">
 
-            <div class="hero-cta">
-                <a class="btn btn-primary large" href="#">BOOK NOW</a>
+                <div class="hero-label">
+                    ✈ Trusted Local Travel Partner in Bintan Island
+                </div>
+
+                <h1>
+                    Explore The Beauty Of
+                    <span>Bintan Island</span>
+                    With Kyrentz Travel
+                </h1>
+
+                <p>
+                    Discover the best Bintan Island tour experience with Kyrentz Travel.
+                    Enjoy private trips, snorkeling adventures, island hopping,
+                    mangrove tours, luxury resorts, and premium transportation services
+                    in Bintan, Indonesia.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="{{ url('/travel-tour') }}"
+                        class="btn btn-primary">
+
+                        Explore Tour Packages
+                    </a>
+
+                    <a href="{{ url('/rent-car') }}"
+                        class="btn btn-outline-light">
+
+                        Rent A Car
+                    </a>
+
+                </div>
+
+                <div class="hero-mini-features">
+
+                    <div>✔ Private Tour</div>
+                    <div>✔ Local Guide</div>
+                    <div>✔ Affordable Price</div>
+                    <div>✔ Fast Response</div>
+
+                </div>
+
             </div>
+
         </div>
-    </div>
-</header>
-
-<main>
-
-<!-- PACKAGES -->
-<section class="section">
-    <h2>Our Tour Packages</h2>
-    <p class="muted">Pilihan paket terbaik untuk semua traveler.</p>
-
-    <div class="grid">
-
-        @forelse($packages as $pkg)
-        <article class="card">
-
-            <img src="{{ asset('assets/images/card1.jpg') }}" alt="">
-
-            <h4>{{ $pkg->title }}</h4>
-
-            <p class="muted">{{ $pkg->duration }}</p>
-
-            <div class="price">
-                Start Rp {{ number_format($pkg->price) }}
-            </div>
-
-            <a href="{{ url('/packages/'.$pkg->slug) }}" class="btn btn-outline">
-                Detail
-            </a>
-
-        </article>
-        @empty
-        <p>Tidak ada paket tersedia</p>
-        @endforelse
 
     </div>
+
 </section>
 
-<!-- ABOUT -->
-<section class="section homepage-about">
-    <div class="homepage-about-inner">
+<!-- ======================================================
+DESTINATIONS
+====================================================== -->
 
-        <div class="about-content">
-            <span class="about-badge">Kyrentz Travel</span>
+<section class="bintan-destination-section">
 
-            <h3>Explore Batam With Local Experts</h3>
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-tag">
+                TOP DESTINATIONS
+            </span>
+
+            <h2>
+                Best Tourist Attractions In Bintan Island
+            </h2>
 
             <p>
-                Kami menyediakan pengalaman perjalanan terbaik di Batam,
-                mulai dari city tour, snorkeling, hingga private trip.
+                Explore the most popular tourist destinations and hidden gems
+                across Bintan Island, Indonesia.
             </p>
 
-            <div class="about-highlights">
-                <div class="hl">✓ Bilingual Guide</div>
-                <div class="hl">✓ Private Trip</div>
-                <div class="hl">✓ Corporate Tour</div>
+        </div>
+
+        <div class="destination-grid">
+
+            <!-- LARGE -->
+            <div class="destination-card large">
+
+                <img src="{{ asset('assets/images/bintan1.png') }}">
+
+                <div class="destination-overlay">
+
+                    <h3>Treasure Bay Bintan</h3>
+
+                    <p>
+                        Crystal lagoon, water sports & luxury activities
+                    </p>
+
+                </div>
+
             </div>
 
-            <a href="#" class="btn btn-primary about-btn">Read More</a>
-        </div>
+            <!-- SMALL -->
+            <div class="destination-card">
 
-        <div class="about-image-card">
-            <img src="{{ asset('assets/images/about-preview.jpg') }}">
-            <div class="img-overlay">Trusted Local Operator</div>
-        </div>
+                <img src="{{ asset('assets/images/bintan2.jpg') }}">
 
-    </div>
-</section>
+                <div class="destination-overlay">
+                    <h3>Lagoi Bay</h3>
+                </div>
 
-<!-- TESTIMONIAL -->
-<section class="section">
-    <h3>What Our Clients Say</h3>
-
-    <div class="grid">
-
-        @foreach($testimonials as $testi)
-        <div class="card">
-            <p>"{{ $testi->message }}"</p>
-            <div class="muted mt-2">
-                — {{ $testi->name }} (⭐ {{ $testi->rating }})
             </div>
+
+            <div class="destination-card">
+
+                <img src="{{ asset('assets/images/bintan3.jpg') }}">
+
+                <div class="destination-overlay">
+                    <h3>Blue Lake Bintan</h3>
+                </div>
+
+            </div>
+
+            <div class="destination-card">
+
+                <img src="{{ asset('assets/images/bintan4.jpg') }}">
+
+                <div class="destination-overlay">
+                    <h3>Safari Lagoi</h3>
+                </div>
+
+            </div>
+
+            <div class="destination-card">
+
+                <img src="{{ asset('assets/images/bintan5.jpg') }}">
+
+                <div class="destination-overlay">
+                    <h3>Mangrove Tour</h3>
+                </div>
+
+            </div>
+
         </div>
-        @endforeach
 
     </div>
+
 </section>
 
-<!-- GALLERY -->
-<section class="section">
-    <h3>Gallery</h3>
+<!-- ======================================================
+BEST SELLER PACKAGE
+====================================================== -->
 
-    <div class="grid">
+<section class="best-package-section">
 
-        @foreach($gallery as $img)
-            <img src="{{ asset('storage/'.$img->image) }}">
-        @endforeach
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-tag">
+                BEST SELLER TOURS
+            </span>
+
+            <h2>
+                Popular Bintan Tour Packages
+            </h2>
+
+            <p>
+                Discover our most favorite Bintan Island travel packages
+                for couples, families, and corporate trips.
+            </p>
+
+        </div>
+
+        <div class="package-modern-grid">
+
+            @foreach($packages->take(2) as $package)
+            
+            <div class="package-modern-card">
+
+                <div class="package-top">
+
+                    <h3>
+                        {{ $package->title }}
+                    </h3>
+
+                    <div class="package-price">
+
+                        IDR {{ number_format($package->price) }}
+
+                        <span>/ pax</span>
+
+                    </div>
+
+                </div>
+
+                <div class="package-feature-list">
+
+                    <div>✔ {{ $package->duration }}</div>
+                    <div>✔ Private Transportation</div>
+                    <div>✔ Local Tour Guide</div>
+                    <div>✔ Popular Tourist Destination</div>
+
+                </div>
+
+                <a href="{{ url('/travel-tour') }}"
+                    class="btn btn-primary package-btn">
+
+                    View Tour Detail
+                </a>
+
+            </div>
+
+            @endforeach
+
+        </div>
 
     </div>
+
 </section>
 
-</main>
+<!-- ======================================================
+RENT CAR
+====================================================== -->
+
+<section class="home-rent-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-tag">
+                CAR RENTAL
+            </span>
+
+            <h2>
+                Best Car Rental Service In Bintan
+            </h2>
+
+            <p>
+                Comfortable vehicles for private trips,
+                airport transfer, family holidays, and business travel.
+            </p>
+
+        </div>
+
+        <div class="home-car-grid">
+
+            @foreach($cars->take(3) as $car)
+
+            <div class="home-car-card">
+
+                <img
+                    src="{{ asset('storage/'.$car->image) }}"
+                    alt="{{ $car->name }}"
+                >
+
+                <div class="car-body">
+
+                    <h3>
+                        {{ $car->name }}
+                    </h3>
+
+                    <p>
+                        {{ Str::limit($car->description, 80) }}
+                    </p>
+
+                    <div class="car-price">
+
+                        IDR {{ number_format($car->price) }}/day
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            @endforeach
+
+        </div>
+
+        <div class="center-btn">
+
+            <a href="{{ url('/rent-car') }}"
+                class="btn btn-primary">
+
+                Check Car Availability
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ======================================================
+WHY CHOOSE US
+====================================================== -->
+
+<section class="why-home-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-tag">
+                WHY KYRENTZ TRAVEL
+            </span>
+
+            <h2>
+                Trusted Bintan Local Travel Expert
+            </h2>
+
+            <p>
+                We provide professional travel services with local experience,
+                comfortable transportation, and unforgettable holiday moments.
+            </p>
+
+        </div>
+
+        <div class="why-modern-grid">
+
+            <div class="why-modern-card">
+
+                <div class="why-icon">
+                    🌴
+                </div>
+
+                <h3>
+                    Best Destinations
+                </h3>
+
+                <p>
+                    Explore beautiful beaches, mangrove forests,
+                    lagoons, and famous attractions in Bintan Island.
+                </p>
+
+            </div>
+
+            <div class="why-modern-card">
+
+                <div class="why-icon">
+                    🚗
+                </div>
+
+                <h3>
+                    Premium Transport
+                </h3>
+
+                <p>
+                    Comfortable and clean vehicles with professional drivers
+                    for your holiday and business trips.
+                </p>
+
+            </div>
+
+            <div class="why-modern-card">
+
+                <div class="why-icon">
+                    ⭐
+                </div>
+
+                <h3>
+                    Trusted Service
+                </h3>
+
+                <p>
+                    Friendly team, fast response,
+                    affordable prices, and excellent customer experience.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ======================================================
+TESTIMONIAL
+====================================================== -->
+
+<section class="testimonial-modern-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-tag">
+                TESTIMONIAL
+            </span>
+
+            <h2>
+                What Travelers Say About Us
+            </h2>
+
+        </div>
+
+        <div class="testimonial-grid">
+
+            @foreach($testimonials as $testi)
+
+            <div class="testimonial-card">
+
+                <div class="testimonial-stars">
+                    ⭐⭐⭐⭐⭐
+                </div>
+
+                <p>
+                    "{{ $testi->message }}"
+                </p>
+
+                <h4>
+                    {{ $testi->name }}
+                </h4>
+
+            </div>
+
+            @endforeach
+
+        </div>
+    </div>
+
+</section>
 
 @endsection

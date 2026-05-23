@@ -3,63 +3,106 @@
 namespace App\Http\Controllers\Admin;
 
 use App\Http\Controllers\Controller;
+use App\Models\Package;
 use Illuminate\Http\Request;
 
 class PackageController extends Controller
 {
-    /**
-     * Display a listing of the resource.
-     */
     public function index()
     {
-        //
+        $packages = Package::latest()->get();
+
+        return view('admin.packages.index', compact('packages'));
     }
 
-    /**
-     * Show the form for creating a new resource.
-     */
     public function create()
     {
-        //
+        return view('admin.packages.create');
     }
 
-    /**
-     * Store a newly created resource in storage.
-     */
     public function store(Request $request)
     {
-        //
+        $request->validate([
+            'title' => 'required',
+            'price' => 'required',
+            'duration' => 'nullable',
+            'description' => 'nullable',
+            'includes' => 'nullable',
+            'excludes' => 'nullable',
+            'itinerary' => 'nullable',
+            'image' => 'required|image'
+        ]);
+
+        $image = $request->file('image')->store('packages', 'public');
+
+        Package::create([
+            'title' => $request->title,
+            'price' => $request->price,
+            'duration' => $request->duration,
+            'description' => $request->description,
+            'includes' => $request->includes,
+            'excludes' => $request->excludes,
+            'itinerary' => $request->itinerary,
+            'image' => $image
+        ]);
+
+        return redirect()
+            ->route('admin.packages.index')
+            ->with('success', 'Paket wisata berhasil ditambahkan');
     }
 
-    /**
-     * Display the specified resource.
-     */
-    public function show(string $id)
+    public function edit(Package $package)
     {
-        //
+        return view('admin.packages.edit', compact('package'));
     }
 
-    /**
-     * Show the form for editing the specified resource.
-     */
-    public function edit(string $id)
+    public function update(Request $request, Package $package)
     {
-        //
+        $request->validate([
+            'title' => 'required',
+            'price' => 'required',
+            'duration' => 'nullable',
+            'description' => 'nullable',
+            'includes' => 'nullable',
+            'excludes' => 'nullable',
+            'itinerary' => 'nullable',
+        ]);
+
+        $data = [
+            'title' => $request->title,
+            'price' => $request->price,
+            'duration' => $request->duration,
+            'description' => $request->description,
+            'includes' => $request->includes,
+            'excludes' => $request->excludes,
+            'itinerary' => $request->itinerary,
+        ];
+
+        if ($request->hasFile('image')) {
+
+            $data['image'] = $request
+                ->file('image')
+                ->store('packages', 'public');
+        }
+
+        $package->update($data);
+
+        return redirect()
+            ->route('admin.packages.index')
+            ->with('success', 'Paket wisata berhasil diupdate');
     }
 
-    /**
-     * Update the specified resource in storage.
-     */
-    public function update(Request $request, string $id)
+    public function destroy(Package $package)
     {
-        //
+        $package->delete();
+
+        return back()->with('success', 'Paket wisata berhasil dihapus');
     }
 
-    /**
-     * Remove the specified resource from storage.
-     */
-    public function destroy(string $id)
-    {
-        //
-    }
+    public function travelTour()
+{
+    $packages = Package::latest()->get();
+
+    return view('travel-tour', compact('packages'));
+}
 }

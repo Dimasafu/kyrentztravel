@@ -5,6 +5,16 @@ namespace App\Models;
 use Illuminate\Database\Eloquent\Model;
 
 class Car extends Model
-{
-    
+{   
+    protected $fillable = [
+        'name',
+        'price',
+        'description',
+        'capacity',
+        'luggage',
+        'image',
+        'status',
+        'start_date',
+        'end_date'
+    ];
 }

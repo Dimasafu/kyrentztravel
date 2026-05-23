@@ -3,160 +3,281 @@
 @section('content')
 
 <!-- HERO -->
-<header class="page-hero about-hero">
-    <div class="page-hero-inner">
-        <h1>About Kyrentz Travel</h1>
-        <p class="hero-sub">
-            Your trusted local travel partner in Batam — professional service, friendly guides and curated experiences.
-        </p>
-    </div>
-</header>
+<section class="travel-tour-hero">
 
-<main>
+    <div class="hero-overlay"></div>
 
-    <!-- INTRO + STATS -->
-    <section class="section intro-section">
-        <div class="container">
-            <div class="intro-grid">
+    <div class="container">
 
-                <div class="intro-text">
-                    <h2>We create memorable Batam experiences</h2>
-                    <p>
-                        Kyla Travel hadir untuk membantu wisatawan lokal & mancanegara menikmati Batam dengan aman, nyaman, dan penuh cerita
-                    </p>
-                    <p>
-                        Kami menyediakan paket wisata, private trip, transport, serta layanan booking cepat via WhatsApp.
-                    </p>
-                </div>
+        <div class="travel-hero-content">
 
-                <div class="stats-cards">
-                    <div class="stat-card">
-                        <div class="stat-big">2k+</div>
-                        <div class="stat-label">Travellers</div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="stat-big">4.8</div>
-                        <div class="stat-label">Rating</div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="stat-big">50+</div>
-                        <div class="stat-label">Destinations</div>
-                    </div>
-                </div>
+            <span class="hero-badge">
+                Trusted Bintan Tour & Car Rental Service
+            </span>
 
-            </div>
-        </div>
-    </section>
+            <h1>
+                Explore Bintan Island With Trusted
+                Tour, Travel & Car Rental Services
+            </h1>
 
-    <!-- WHY US -->
-    <section class="section why-us-cards">
-        <div class="container">
-            <h2 class="center">Why choose Kyrentz Travel?</h2>
-
-            <div class="why-grid">
-                <article class="why-card">
-                    <div class="icon-circle">⭐</div>
-                    <h3>Trusted & Experienced</h3>
-                    <p>Guide berpengalaman & support 24/7.</p>
-                </article>
-
-                <article class="why-card">
-                    <div class="icon-circle">🛡️</div>
-                    <h3>Safety First</h3>
-                    <p>Armada aman & standar operasional jelas.</p>
-                </article>
-
-                <article class="why-card">
-                    <div class="icon-circle">🧭</div>
-                    <h3>Local Expert</h3>
-                    <p>Tim lokal tahu spot terbaik di Batam.</p>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <!-- TEAM -->
-    <section class="section team-section">
-        <div class="container">
-            <h2 class="center">Our Team</h2>
-
-            <div class="team-grid">
-
-                <article class="team-card">
-                    <div class="team-photo"
-                        style="background-image:url('{{ asset('assets/images/team-ari.jpg') }}')">
-                    </div>
-                    <div class="team-body">
-                        <h4>Ari — Founder</h4>
-                        <p class="muted">Passionate about tourism & hospitality.</p>
-                        <div class="tag-row">
-                            <span class="pill">Founder</span>
-                            <span class="pill">English</span>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="team-card">
-                    <div class="team-photo"
-                        style="background-image:url('{{ asset('assets/images/team-sari.jpg') }}')">
-                    </div>
-                    <div class="team-body">
-                        <h4>Sari — Operations</h4>
-                        <p class="muted">Handles booking & logistics.</p>
-                        <div class="tag-row">
-                            <span class="pill">Operations</span>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="team-card">
-                    <div class="team-photo"
-                        style="background-image:url('{{ asset('assets/images/team-dito.jpg') }}')">
-                    </div>
-                    <div class="team-body">
-                        <h4>Dito — Guide</h4>
-                        <p class="muted">Bilingual & certified guide.</p>
-                        <div class="tag-row">
-                            <span class="pill">Guide</span>
-                        </div>
-                    </div>
-                </article>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- VISION -->
-    <section class="section vision-section">
-        <div class="container text-center">
-            <h2>Our Vision</h2>
             <p>
-                Menjadi partner wisata terpercaya di Batam yang mengedepankan kenyamanan, pengalaman lokal, dan keberlanjutan.
+                Kyrentz Travel provides professional Bintan tour packages,
+                private trips, airport transfers, and car rental services
+                for travelers looking to explore the beauty of Bintan Island,
+                Indonesia comfortably and safely.
             </p>
 
-            <div class="vision-grid">
-                <div class="vision-card">
-                    <h4>Customer First</h4>
-                    <p>Kepuasan tamu prioritas utama.</p>
-                </div>
-                <div class="vision-card">
-                    <h4>Responsible Travel</h4>
-                    <p>Mendukung wisata berkelanjutan.</p>
-                </div>
-                <div class="vision-card">
-                    <h4>Quality Experience</h4>
-                    <p>Standar layanan terbaik.</p>
-                </div>
-            </div>
+            <div class="hero-buttons">
 
-            <div style="margin-top:28px">
-                <a class="btn btn-primary" href="#">
-                    Book a Trip
+                <a href="{{ url('/travel-tour') }}" class="btn btn-primary">
+                    Explore Bintan Tours
                 </a>
-            </div>
-        </div>
-    </section>
 
-</main>
+                <a href="https://wa.me/628123456789"
+                    target="_blank"
+                    class="btn btn-outline-light">
+
+                    WhatsApp Us
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+<section class="about-section-modern">
+
+    <div class="container">
+
+        <div class="about-grid">
+
+            <div class="about-image">
+
+                <img src="{{ asset('assets/images/Bintan.webp') }}"
+                    alt="Kyrentz Travel Bintan Tour and Car Rental">
+
+            </div>
+
+            <div class="about-content">
+
+                <span class="section-tag">
+                    ABOUT KYRENTZ TRAVEL
+                </span>
+
+                <h2>
+                    Your Trusted Bintan Island Travel Partner
+                </h2>
+
+                <p>
+                    Kyrentz Travel is a local travel agency in Bintan Island
+                    specializing in Bintan tour packages, private island trips,
+                    snorkeling tours, mangrove tours, airport transfers,
+                    and premium car rental services.
+                </p>
+
+                <p>
+                    We help local and international travelers discover the best
+                    destinations in Bintan such as Lagoi Bay, Treasure Bay,
+                    Blue Lake, Safari Lagoi, Trikora Beach, and Mangrove Tour
+                    experiences with professional service and affordable prices.
+                </p>
+
+                <div class="about-features">
+
+                    <div class="feature-item">
+                        ✅ Fast & Easy Booking Process
+                    </div>
+
+                    <div class="feature-item">
+                        ✅ Local Bintan Travel Experts
+                    </div>
+
+                    <div class="feature-item">
+                        ✅ Comfortable & Clean Vehicles
+                    </div>
+
+                    <div class="feature-item">
+                        ✅ Friendly Customer Support
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- WHY US -->
+<section class="why-modern-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-tag">
+                WHY CHOOSE KYRENTZ
+            </span>
+
+            <h2>
+                The Best Choice For Bintan Tour & Travel
+            </h2>
+
+            <p>
+                Enjoy a comfortable and memorable holiday experience
+                in Bintan Island with trusted local services.
+            </p>
+
+        </div>
+
+        <div class="why-modern-grid">
+
+            <div class="why-modern-card">
+
+                <div class="why-icon">
+                    🛡️
+                </div>
+
+                <h3>Safe & Trusted Service</h3>
+
+                <p>
+                    Professional drivers, experienced local guides,
+                    and well-maintained vehicles for safe travel in Bintan.
+                </p>
+
+            </div>
+
+            <div class="why-modern-card">
+
+                <div class="why-icon">
+                    🚘
+                </div>
+
+                <h3>Premium Car Rental</h3>
+
+                <p>
+                    Available daily car rental, private transport,
+                    airport pickup, and family trip transportation.
+                </p>
+
+            </div>
+
+            <div class="why-modern-card">
+
+                <div class="why-icon">
+                    🌴
+                </div>
+
+                <h3>Bintan Destination Expert</h3>
+
+                <p>
+                    Explore famous tourist attractions and hidden gems
+                    around Bintan Island with local experts.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section class="contact-modern-section">
+
+    <div class="container">
+
+        <div class="contact-modern-card">
+
+            <div class="contact-left">
+
+                <span class="section-tag">
+                    CONTACT KYRENTZ TRAVEL
+                </span>
+
+                <h2>
+                    Plan Your Bintan Trip With Us
+                </h2>
+
+                <p>
+                    Contact Kyrentz Travel for Bintan tour packages,
+                    private trips, car rental services, airport transfer,
+                    and travel consultation in Bintan Island.
+                </p>
+
+                <div class="contact-info-list">
+
+                    <div>
+                        <strong>WhatsApp</strong>
+                        <p>+62 812-3456-7890</p>
+                    </div>
+
+                    <div>
+                        <strong>Email</strong>
+                        <p>info@kyrentztravel.id</p>
+                    </div>
+
+                    <div>
+                        <strong>Location</strong>
+                        <p>Bintan Island, Riau Islands, Indonesia</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="contact-right">
+
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.1264763108093!2d104.2343534757458!3d1.067017262418059!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31d98300571c97ad%3A0x5518b787f85d9aac!2skyrentz%20rent%20car%2C%20tour%20and%20travel!5e0!3m2!1sid!2sid!4v1778657489561!5m2!1sid!2sid"
+                width="600"
+                height="450"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CTA -->
+<section class="bottom-cta-section">
+
+    <div class="container">
+
+        <div class="bottom-cta-box">
+
+            <h2>
+                Ready To Explore Bintan Island?
+            </h2>
+
+            <p>
+                Book your Bintan tour package or car rental today
+                with Kyrentz Travel for the best island experience.
+            </p>
+
+            <a href="https://wa.me/628123456789"
+                target="_blank"
+                class="btn btn-primary">
+
+                Book via WhatsApp
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
 
 @endsection

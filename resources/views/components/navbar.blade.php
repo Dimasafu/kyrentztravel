@@ -2,10 +2,10 @@
     <div class="nav-inner">
   
       <div class="brand">
-        <div class="logo">KT</div>
+        <div class="logo"></div>
         <div class="brand-text">
-          <div class="small-muted">Kyrentz & Travel</div>
-          <div class="tag">Explore Batam Island</div>
+          <div class="small-muted">Kyrentz, Tour & Travel</div>
+          <div class="tag">Explore Bintan Island</div>
         </div>
       </div>
   
@@ -13,15 +13,14 @@
   
       <div class="menu">
         <a href="{{ url('/') }}">Home</a>
-        <a href="{{ url('/packages') }}">Service</a>
+        <a href="{{ url('/rent-car') }}">Rent Car</a>
+        <a href="{{ url('/travel-tour') }}">Travel & Tour</a>
         <a href="{{ url('/about') }}">About</a>
-        <a href="{{ url('/contact') }}">Contact</a>
-        <a href="{{ url('/gallery') }}">Gallery</a>
-      </div>
+        <a href="{{ url('/blog') }}">Blog</a>
+    </div>
   
       <div class="actions">
         <a class="btn btn-outline" href="https://wa.me/628123456789" target="_blank">WhatsApp</a>
-        <a class="btn btn-primary" href="#">Book Now</a>
       </div>
   
     </div>
